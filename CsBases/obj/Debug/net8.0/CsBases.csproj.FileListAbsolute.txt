@@ -1,0 +1,14 @@
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\bin\Debug\net8.0\CsBases.exe
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\bin\Debug\net8.0\CsBases.deps.json
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\bin\Debug\net8.0\CsBases.runtimeconfig.json
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\bin\Debug\net8.0\CsBases.dll
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\bin\Debug\net8.0\CsBases.pdb
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\CsBases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\CsBases.AssemblyInfoInputs.cache
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\CsBases.AssemblyInfo.cs
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\CsBases.csproj.CoreCompileInputs.cache
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\CsBases.dll
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\refint\CsBases.dll
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\CsBases.pdb
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\CsBases.genruntimeconfig.cache
+C:\Users\PAIS GAMER\Desktop\dotNet\CsBases\obj\Debug\net8.0\ref\CsBases.dll
